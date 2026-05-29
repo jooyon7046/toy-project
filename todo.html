@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple TODO</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 로그인 화면 -->
+    <section id="login-section" class="card">
+      <h1>TODO 앱</h1>
+      <p class="subtitle">사용자 이름을 입력하세요</p>
+      <form id="login-form">
+        <input
+          type="text"
+          id="username-input"
+          placeholder="사용자 이름"
+          autocomplete="username"
+          required
+        />
+        <button type="submit">시작하기</button>
+      </form>
+    </section>
+
+    <!-- TODO 화면 -->
+    <section id="todo-section" class="card hidden">
+      <header class="todo-header">
+        <div>
+          <h1>TODO</h1>
+          <p id="welcome-text" class="subtitle"></p>
+        </div>
+        <button id="logout-btn" type="button">로그아웃</button>
+      </header>
+
+      <form id="todo-form">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="할 일을 입력하세요"
+          autocomplete="off"
+          required
+        />
+        <button type="submit">추가</button>
+      </form>
+
+      <ul id="todo-list"></ul>
+      <p id="empty-message" class="empty-message hidden">등록된 할 일이 없습니다.</p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
